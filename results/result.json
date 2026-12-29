@@ -1,0 +1,17 @@
+{
+ "name": "sdet4_semi_detr",
+ "group": "P4_SEMI2D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the 10 % supervised reference",
+ "metric": "val mAP at IoU 0.5 (3 classes)",
+ "value": 0.3169,
+ "chance": 0.2758,
+ "first10_loss": 2.3548,
+ "last10_loss": 0.13826,
+ "gpu_h": 0.618,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 17:31",
+ "notes": "Semi-DETR (Zhang et al. 2023): one-to-many matching on pseudo labels first and one-to-one later, consistency of queries built from the teacher boxes in both views, pseudo boxes mined with a two-component score model per class; class AP [0.564, 0.284, 0.103], reference [0.526, 0.195, 0.106]; 300 labelled / 2700 unlabelled images, 15000 steps, 683587 pseudo boxes, last thresholds [0.2, 0.2, 0.2]; peak VRAM 1.1 GiB; seed 777"
+}
